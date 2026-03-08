@@ -1,0 +1,32 @@
+.container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.needleSvg {
+    pointer-events: none;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+
+}
+
+
+
+
+@keyframes rotate {
+    from {
+        transform: rotate(-60deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+        /* your target angle */
+    }
+}
